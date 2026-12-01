@@ -43,7 +43,7 @@ pdf-extract = "0.12"
 image_scan_report = { package = "judex", path = ".", features = ["preview"] }
 assert_cmd = "2"
 insta = { version = "1", features = ["json"] }
-rstest = "0.28"
+rstest = "0.29"
 tempfile = "3"
 
 [profile.release]
