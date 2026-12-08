@@ -340,7 +340,7 @@ covers, so that each crate's own copyright notice is preserved.
 - strum_macros 0.27.2 (https://github.com/Peternator7/strum)
 - enum-ordinalize-derive 4.4.2 (https://github.com/magiclen/enum-ordinalize)
 - enum-ordinalize 4.4.2 (https://github.com/magiclen/enum-ordinalize)
-- typst-as-lib 0.17.0 (https://github.com/Relacibo/typst-as-lib)
+- typst-as-lib 0.18.0 (https://github.com/Relacibo/typst-as-lib)
 - core_maths 0.1.1 (https://github.com/robertbastian/core_maths)
 - libm 0.2.16 (https://github.com/rust-lang/compiler-builtins)
 - simd-adler32 0.3.10 (https://github.com/mcountryman/simd-adler32)
@@ -9226,7 +9226,7 @@ SOFTWARE.
 ### MIT License (MIT)
 
 Applies to:
-- typst-as-lib 0.17.0
+- typst-as-lib 0.18.0
 
 <details>
 <summary>Full text</summary>
