@@ -51,7 +51,7 @@ covers, so that each crate's own copyright notice is preserved.
 - ciborium-io 0.2.2 (https://github.com/enarx/ciborium)
 - ciborium-ll 0.2.2 (https://github.com/enarx/ciborium)
 - ciborium 0.2.2 (https://github.com/enarx/ciborium)
-- ureq 3.5.1 (https://github.com/algesten/ureq)
+- ureq 3.5.2 (https://github.com/algesten/ureq)
 - zune-core 0.5.3 (https://github.com/etemesi254/zune-image)
 - zune-jpeg 0.5.15 (https://github.com/etemesi254/zune-image/tree/dev/crates/zune-jpeg)
 - clap 4.6.7 (https://github.com/clap-rs/clap)
@@ -59,9 +59,9 @@ covers, so that each crate's own copyright notice is preserved.
 - clap_derive 4.6.7 (https://github.com/clap-rs/clap)
 - clap_lex 1.1.1 (https://github.com/clap-rs/clap)
 - serde_spanned 1.1.3 (https://github.com/toml-rs/toml)
-- toml 1.2.1+spec-1.1.0 (https://github.com/toml-rs/toml)
+- toml 1.2.3+spec-1.1.0 (https://github.com/toml-rs/toml)
 - toml_datetime 1.1.3+spec-1.1.0 (https://github.com/toml-rs/toml)
-- toml_parser 1.1.5+spec-1.1.0 (https://github.com/toml-rs/toml)
+- toml_parser 1.1.7+spec-1.1.0 (https://github.com/toml-rs/toml)
 - toml_writer 1.2.0+spec-1.1.0 (https://github.com/toml-rs/toml)
 - anstream 1.0.0 (https://github.com/rust-cli/anstyle.git)
 - anstyle-parse 1.0.0 (https://github.com/rust-cli/anstyle.git)
@@ -106,7 +106,7 @@ covers, so that each crate's own copyright notice is preserved.
 - fastrand 2.5.0 (https://github.com/smol-rs/fastrand)
 - flate2 1.1.11 (https://github.com/rust-lang/flate2-rs)
 - fnv 1.0.7 (https://github.com/servo/rust-fnv)
-- form_urlencoded 1.2.2 (https://github.com/servo/rust-url)
+- form_urlencoded 1.2.3 (https://github.com/servo/rust-url)
 - hashbrown 0.17.1 (https://github.com/rust-lang/hashbrown)
 - heck 0.5.0 (https://github.com/withoutboats/heck)
 - httparse 1.10.1 (https://github.com/seanmonstar/httparse)
@@ -158,7 +158,7 @@ covers, so that each crate's own copyright notice is preserved.
 - unicode-properties 0.1.5 (https://github.com/unicode-rs/unicode-properties)
 - unicode-segmentation 1.13.3 (https://github.com/unicode-rs/unicode-segmentation)
 - unicode-vo 0.1.0 (https://github.com/RazrFalcon/unicode-vo)
-- url 2.5.8 (https://github.com/servo/rust-url)
+- url 2.5.9 (https://github.com/servo/rust-url)
 - yaml-rust 0.4.5 (https://github.com/chyh1990/yaml-rust)
 - bit-set 0.8.0 (https://github.com/contain-rs/bit-set)
 - bit-vec 0.8.0 (https://github.com/contain-rs/bit-vec)
@@ -362,7 +362,7 @@ covers, so that each crate's own copyright notice is preserved.
 - csv-core 0.1.13 (https://github.com/BurntSushi/rust-csv)
 - csv 1.4.0 (https://github.com/BurntSushi/rust-csv)
 - memchr 2.8.3 (https://github.com/BurntSushi/memchr)
-- walkdir 2.5.0 (https://github.com/BurntSushi/walkdir)
+- walkdir 2.5.1 (https://github.com/BurntSushi/walkdir)
 - strsim 0.11.1 (https://github.com/rapidfuzz/strsim-rs)
 - quick-xml 0.42.0 (https://github.com/tafia/quick-xml)
 - color_quant 1.1.0 (https://github.com/image-rs/color_quant.git)
@@ -2231,7 +2231,7 @@ Applies to:
 - ciborium-io 0.2.2
 - ciborium-ll 0.2.2
 - ciborium 0.2.2
-- ureq 3.5.1
+- ureq 3.5.2
 - zune-core 0.5.3
 - zune-jpeg 0.5.15
 
@@ -2453,9 +2453,9 @@ Applies to:
 - clap_derive 4.6.7
 - clap_lex 1.1.1
 - serde_spanned 1.1.3
-- toml 1.2.1+spec-1.1.0
+- toml 1.2.3+spec-1.1.0
 - toml_datetime 1.1.3+spec-1.1.0
-- toml_parser 1.1.5+spec-1.1.0
+- toml_parser 1.1.7+spec-1.1.0
 - toml_writer 1.2.0+spec-1.1.0
 
 <details>
@@ -4855,7 +4855,7 @@ Applies to:
 - fastrand 2.5.0
 - flate2 1.1.11
 - fnv 1.0.7
-- form_urlencoded 1.2.2
+- form_urlencoded 1.2.3
 - hashbrown 0.17.1
 - heck 0.5.0
 - httparse 1.10.1
@@ -4907,7 +4907,7 @@ Applies to:
 - unicode-properties 0.1.5
 - unicode-segmentation 1.13.3
 - unicode-vo 0.1.0
-- url 2.5.8
+- url 2.5.9
 - yaml-rust 0.4.5
 
 <details>
@@ -9649,7 +9649,7 @@ Applies to:
 - csv-core 0.1.13
 - csv 1.4.0
 - memchr 2.8.3
-- walkdir 2.5.0
+- walkdir 2.5.1
 
 <details>
 <summary>Full text</summary>
