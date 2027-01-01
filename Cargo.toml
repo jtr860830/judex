@@ -38,7 +38,7 @@ toml = "1"
 
 [dev-dependencies]
 httpmock = "0.9"
-lopdf = "0.47"
+lopdf = "0.48"
 pdf-extract = "0.12"
 image_scan_report = { package = "judex", path = ".", features = ["preview"] }
 assert_cmd = "2"
